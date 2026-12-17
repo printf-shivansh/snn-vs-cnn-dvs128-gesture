@@ -1,0 +1,6 @@
+snn_env/
+data/
+__pycache__/
+*.pyc
+*.pth
+.DS_Store
